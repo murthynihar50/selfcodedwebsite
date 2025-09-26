@@ -1,0 +1,48 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title>Legacies of the Vanquished </title>
+<style>
+
+@fontface{
+    font-family:"myolf"; 
+    src: url("oldfont.ttf");
+
+}
+
+.one
+{
+
+  font-family:"myolf"; 
+  margin-top:10%;
+  margin-bottom:10%;
+  margin-right:25%;
+  margin-left:20%;
+  Font-size:20px; 
+}
+
+
+</style>
+</head>
+<body>
+<div class="one">
+<h1>Legacies of the Vanquished</h1>
+<p>If you are an Indian then the Ramayana and and the Mahabharata are two of the quintessential stories on which you have been brought up on. The references and allusions to it in the modern day Indian society is omnipresent. Since, I first heard the story of Ramayana and Mahabharata I was mesmerised and had always admired the protagonists, Rama and Yudhistira, for their virtue and sense of duty.
+<br/>
+
+There are said to be many version of the epics, many retellings and renditions, one such modern retelling is from Anand Neelakantan in his versions he tries to tell the story through the eyes of its villians, Ravana and Duryodhana <br/><br/>
+
+<br/>
+<img src="bookcover.png" width=100%>
+<br/><br/>
+
+<em>" In the pages of history, as always, it is the version told by the victors that lives on. The voice of the vanquished remains lost in silence. But what if Ravana and his people had a different story to tell?"</em>
+This logline astutely expresses the authors intention for writing the two books.<br/><br/>
+
+The author charitably expresses the point of view of its protagonists and gives their actions the most favourable interpretation.
+He criticises the people and who we always thought to be our heroes, questions their motives and their ideals. He humanises everyone involved . They were people just like us with egos, insecurities, self doubts, armed with jealousy, greed, hatred, subjected to injustice, who regardless of their self doubts stood up for their individual ideals which they believed to be true, Not villians or heroes. Who got to judge who was righteous and who was evil?. Maybe that made a world of difference.</p> 
+</div>
+<h2><a href="blogs.html"> Back to blogs</a></h2>
+</body>
+</html>
+

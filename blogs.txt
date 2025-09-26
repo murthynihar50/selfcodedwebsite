@@ -1,0 +1,67 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title>blogs</title>
+<style>
+@font face
+{
+    font-family:"mymuli"; 
+    src: url("mulish.ttf");
+}
+div
+
+{font-family:"mymuli"; 
+  margin-top:10%;
+  margin-bottom:10%;
+  margin-right:15%;
+  margin-left:15%;
+  font-size:20px; 
+}
+h1
+{
+font-size:60px;
+}
+h3
+{font-size:30px;
+}
+
+a:link {
+  color: #c7528c; 
+  background-color: transparent; 
+  text-decoration: none;
+}
+
+a:visited {
+  color: #84dde0;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #eba236;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+
+</style>
+</head>
+<body>
+<div>
+<h1><a href="blogs.html"style="text-decoration:none;"><font color="#ed2424">Blo</font><font color= "#b9cc0c">gs</font></h1></h1>
+<h3>
+<a href="legaciesofthevanquished.html"> Legacies of the Vanquished | </a>
+<a href="scaffoldingoftheaiedifice.html"> Looking at the scaffolding of the AI edifice | </a>
+<a href="thegreatindianjugaad.html"> The great Indian Jugaad | </a>
+<a href="filmrecommendations.html"> Film recommendations:Genre:- Travel |</a></h3>
+<div/>
+<h2><a href="menu.html" style ="text decoration:none;"><font color=" black"> Back to <font><font color="#807f7e">Menu</font></a></h2>
+
+</body>
+</html>

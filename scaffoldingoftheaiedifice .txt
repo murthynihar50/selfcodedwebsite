@@ -1,0 +1,102 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title>Looking at the scaffolding of the AI edifice.</title>
+<style> 
+@font-face {
+    font-family:"myfira"; /*a name to be used later*/
+    src: url("firacode.ttf"); /*URL to font*/
+}
+
+div {
+  font-family:"myfira";
+  border: 1px white;
+  margin-top: 50px;
+  margin-bottom: 100px;
+  margin-right: 388px;
+  margin-left: 195px;}
+a:link, a:visited {
+  color:#9ad4ed; 
+  background-color: transparent; 
+  text-decoration: none;
+}
+
+a:hover, a:active {
+  color:#a771d1;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+body {
+  background-color:black;
+  }
+</Style>
+</head>
+<body>
+</head>
+<body>
+<div><h1 style= font-family:"myfira";color:white;>Looking at the scaffolding of the AI edifice.</h1>
+<p style= color:white;text-align:left;
+<span style="color:#f2f277">05.01.2023</span><br/>
+  <br/> <span style="color:#99e699">&lt; My experience &gt;</span> <br/>
+<br/>Recently the internet is flooded with buzz and hype about the  <a href="https://openai.com/product/dall-e-2" target="_blank"> &lt; dall-e &gt; </a>, an text to image generator, and chat gpt. The internet has been largely venerative of the technology. Hailing the future that it entails. Critical examination about these technology has been few and far between. <br/>
+
+<br/>When I was first introduced to the dall-e, I was intrigued, but the emotion that remained was that of an existential dread.The AI could make images out of the a text prompt that you fed it, to the point where you couldn’t differentiate between that and artist made illustrations. <br/>
+
+<br/>Then I came across chat gpt, a language model for dialogue. It can code write stuff like poems, essays, It can solve brain teasers, it can code and so on.The open ai chat gpt crossed about 5 Million users in 5 days, no way feat<br/>
+
+<br/>Full disclosure I haven’t tried the technology because it asked me to provide my number during the sign up process, the aspects of which didn’t make me feel comfortable.I don’t know much about chat gpt except it too was trained on some content available on the web.I would need to know more about it form any kind of opinion about it.
+<br/>
+<img src="aiart.png" width=100%>
+<br/><i>Ai generated art</i> <br/>
+
+<br/><span style="color:#99e699"> &lt;The facts &gt; </span><br/>
+
+
+<br/>Open AI team that is behind the DALL.E hasn’t reveal the data set on which the AI has been trained. But Stable Diffusion another text to image generator was trained off three massive datasets collected by
+<a href="https://laion.ai" target="_blank">&lt; LION &gt; </a> a nonprofit whose compute time was largely funded by Stable Diffusion’s owner, Stability AI.<br/>
+
+<br/>All of LAION’s image datasets are built off of <a href="https://commoncrawl.org " target="_blank">&lt; Common Crawl &gt; </a>, a nonprofit that scrapes billions of webpages monthly and releases them as massive datasets. LAION collected all HTML image tags that had alt-text attributes, classified the resulting 5 billion image-pairs based on their language, and then filtered the results into separate datasets using their resolution, a predicted likelihood of having a watermark, and their predicted “aesthetic” score (i.e. subjective visual quality).<br/>
+
+<br/>The captioned images used for <a href="https://stablediffusionweb.com" target="_blank">  &lt; Stable Diffusion &gt; </a> were scraped from the web, but from where?<a href="https://waxy.org/2022/08/exploring-12-million-of-the-images-used-to-train-stable-diffusions-image-generator/" target="_blank">&lt; Andy Baio has indexed the 12 million images in their sample by domain to find out &gt;.</a> <br/>
+
+<br/> <span style="color:#99e699">&lt; He states his findings as follows :&gt;</span><br/>
+
+<br/>Nearly half of the images, about 47%, were sourced from only 100 domains, with the largest number of images coming from Pinterest. Over a million images, or 8.5% of the total dataset, are scraped from Pinterest’s pinimg.com CDN.<br/>
+
+<br/>User-generated content platforms were a huge source for the image data. WordPress-hosted blogs on wp.com and wordpress.com represented 819k images together, or 6.8% of all images. Other photo, art, and blogging sites included 232k images from Smugmug, 146k from Blogspot, 121k images were from Flickr, 67k images from DeviantArt, 74k from Wikimedia, 48k from 500px, and 28k from Tumblr.<br/>
+
+<br/>Shopping sites were well-represented. The second-biggest domain was Fine Art America, which sells art prints and posters, with 698k images (5.8%) in the dataset. 244k images came from Shopify, 189k each from Wix and Squarespace, 90k from Redbubble, and just over 47k from Etsy.<br/>
+
+<br/>Unsurprisingly, a large number came from stock image sites. 123RF was the biggest with 497k, 171k images came from Adobe Stock’s CDN at ftcdn.net, 117k from PhotoShelter, 35k images from Dreamstime, 23k from iStockPhoto, 22k from Depositphotos, 22k from Unsplash, 15k from Getty Images, 10k from VectorStock, and 10k from Shutterstock, among many others..<br/>
+
+<br/>Now coming to artists work in the dataset Of the top 25 artists in the dataset, only three are still living: Phil Koch, Erin Hanson, and Steve Henderson. The most frequent artist in the dataset? The Painter of Light™ himself, Thomas Kinkade, with <a href="https://laion-aesthetic.datasette.io/laion-aesthetic-6pls/images?_search=%22Thomas+Kinkade%22&_sort=rowid" target="_blank"> &lt; 9,268 images &gt; </a>.<br/>
+
+<br/><span style="color:#99e699"> &lt; How this makes me feel and some thought I have on the top of my head &gt; </span><br/>
+
+<br/>At this point a very troubling questions pop up in my mind, when I see how much user generated content has been taken without consent from the said users.This to me is just old fashioned theft.Did the users of Wordpress sites, deviant art tumbler and Pinterest know what they were signing up for, Pinterest especially has been such a good website for artists and people to showcase and find good art.This whole thing to me feels unethical and disgusting.<br/>
+
+<br/><a href="https://haveibeentrained.com" target="_blank">&lt; I have been trained &gt;</a> is site to investigate just one of the LAION data sets to see if you or your art are in there. Go through this website for yourself and see how extensive the database is. It has screenshots of people  from Tik Toks or similar apps, again generated content. It contains even photos of poor children having midday meals in small NGO’s. Photos of people old, young, women and men. It also contains Nsfw images <br/>
+
+<br/>Isn’t it the onus on ethical data collection on the creators of such projects? Why do we have to opt out our data by ourselves.The makers and users of these databases seem to be very indifferent about the people from who the data is collected from. What precedent does it set if we let them get away with this?<br/>
+
+<br/>Although the creation of such powerful AI is a remarkable feat.The thing that disappoints me the most is how people are so unquestioning about the new technology and don’t even consider the possibility that it could be harmful. To question the  motives and the incentives that drive such creations. The videos and articles about how to leverage this technology to earn money makes me feel uncomfortable. Australian artist Kim Leutwyler told <a href="https://www.theguardian.com/australia-news/2022/dec/12/australian-artists-accuse-popular-ai-imaging-app-of-stealing-content-call-for-stricter-copyright-laws" target="_blank"> &lt; The Guardian &gt; </a>  she recognized the styles of particular artists – including her own style – in Lensa's portraits. It is unfair for any AI company to use the Art that these artists made and eventually putting them out of work and make profits in the process. <br/>
+
+<br/>Open AI is capped for profit company. So clearly profit making is an incentive that they are working toward. Who stands to  benefit from these technologies is surely a question we need to ask.<br/>
+
+<br/>Why are we automating the things that humans actually love, Writing, art and coding are all things that humans love. What problem were the developers of this particular technology looking to solve? Did they even think about the consequences of such technology.These technologies are capable of doing great harm and have the capacity to cause great disruption.<br/>
+
+<br/>To be clear I have no problem with the AI itself , I am only concerned with how it came into being, what problem does it intend to solve, who stands to benifit from it, how they intend to use it.<br/>
+
+<br/>I am left with more questions than answers. <br/>
+
+<br/>Disclaimer: I have taken information from sources on the internet whenever which I thought were legit and have used the same sources to inform my opinion. But this post by no means is a thorough look either the technical legal aspects of AI technology. To know more you will have to do your own due diligence.This post represents my thoughts on the subject on the date which it is published.</p>
+<br/>
+<h2><a href="blogs.html"> &lt; Back to blogs &gt;</a></h2></div>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<head>
+<style> 
+.one
+{ position: relative;
+}
+.two
+{position: absolute;
+  top: 8px;
+  left: 40px;
+  right:0px;
+  
+  }
+.three
+{}
+.four{}
+a:link {
+  color:white;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+/* visited link */
+a:visited {
+  Color:#bdbcbb ;
+background-color: transparent;
+  text-decoration: none;
+}
+
+/* mouse over link */
+a:hover {
+  color:#bdbcbb ;
+background-color: transparent;
+  text-decoration: none;
+}
+a:active {
+  color:grey;
+background-color: transparent;
+  text-decoration: none;
+}
+</style>
+<head>
+<meta charset="utf-8">
+<title>homepage</title>
+<body>
+<div class="one">
+<img src="clearsky.jpg" width=100%>
+<div class="two"><p style="color:white"><marquee width="100%" direction="left" height="100px">
+Note&#58;This Website is under construction&#46; </marquee>  </p> <h1 style="color:white">This is the webpage of one, Nihar Murthy.</h1></br>
+<h2><a href="menu.html">Menu</a></h2></div>
+</div>
+<img src="red.jpg" width=100%>
+<img src="self.jpg" width=100%>
+<img src="rant.jpg" width=100%>
+</div>
+<div class="three"></div>
+<div class="four"></div>
+</body>
+</html>

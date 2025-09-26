@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<title>menu</title>
+<head>
+<style>
+@font-face {
+    font-family:"mymuli"; /*a name to be used later*/
+    src: url("mulish.ttf"); /*URL to font*/
+}
+
+body
+{
+    font-family:"mymuli";
+    
+}
+
+.one
+{
+     height:50px;
+     width:100%;
+     background-color:white;
+     font-size:70px;
+     margin-left:30px;
+     
+}
+.two
+{    
+     font-size:25px;
+     text-align:center;
+     height:350px;
+     width:50%;
+     background-color:white;
+     float:left;
+}
+.three
+{    
+     text-align:center;
+     height:350px;
+     width:50%;
+     background-color:white; 
+     float:left;
+     font-size:25px;
+}
+.four
+{
+     height:50px;
+     width:100%;
+     background-color:white;     
+     text-align:left;
+     font-size:18px;
+     margin-left:30px;
+}
+</style>
+</head>
+<body>
+<div class="one"><font color="#fcf803"> <b>Me</b></font><font color="#edc234"><b>nu</b></font></div>
+<div class="two"><h1><br/> <a href="films.html"style="text-decoration:none;"><font color="#0f0f0f";>Fi</font><font color="#807f7e">lms</font></a><br/> <br/>
+<a href="blogs.html"style="text-decoration:none;"><font color="#ed2424">Blo</font><font color= "#b9cc0c">gs</font></h1></div>
+<div class="three"><h1><br/><a href="photography.html"style="text-decoration:none;"><font color="#0c9611">Photo</font><font color="#92f507">graphy</font></a><br/><br/>
+<a href="art.html"style="text-decoration:none;"><font color="#986edb">A</font><font color="#986edb">r</font><font color="#ff9ed7">t</font></a></h1><br/></div> 
+<div class="four"><h2> <a href="otherstuff.html"style="text-decoration:none;"><font color="#301af0">other</font> <font color="#5486e3">stuff</font></h2></a>
+<h3><a href="newhomepage.html"style="text-decoration:none;"> <font color="#0d0c0c">homepage</font></a></h3></div> 
+</body>
+</html>
+
